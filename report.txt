@@ -1,0 +1,21 @@
+DATA CLEANING REPORT
+
+Original Rows: 16
+Rows After Cleaning: 15
+Duplicates Removed: 1
+
+Missing Values:
+customer_id      0
+customer_name    1
+age              2
+email            1
+join_date        1
+salary           1
+department       2
+city             1
+phone_number     4
+dtype: int64
+
+Invalid Emails:
+mike@example
+tom@example

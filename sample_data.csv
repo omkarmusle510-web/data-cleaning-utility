@@ -1,0 +1,17 @@
+Customer ID,Customer Name,Age,Email,Join Date,Salary,Department,City,Phone Number
+101,John Doe,28,john@example.com,2022-01-15,55000,Sales,Mumbai,9876543210
+102,Jane Smith,,jane@example.com,15/02/2022,62000,HR,Pune,
+103,Mike Johnson,35,mike@example,2022/03/10,not_available,IT,Bangalore,9988776655
+104,Sarah Khan,29,,2022-04-01,58000,Marketing,Delhi,9876501234
+105,David Lee,42,david@example.com,2022-05-18,,Finance,Mumbai,9876512345
+106,Emily Davis,twenty five,emily@example.com,18-06-2022,72000,IT,Chennai,9988001122
+107,Chris Brown,31,chris@example.com,,65000,Sales,Kolkata,9876000000
+108,Alice Green,27,alice@example.com,2022-08-12,54000,,Hyderabad,
+109,Bob White,27,alice@example.com,2022-08-12,54000,,Hyderabad,
+110,,45,robert@example.com,2022-10-05,81000,Management,Mumbai,9999999999
+111,Nina Patel,33,nina@example.com,2022-11-11,67000,HR,Pune,9876123456
+112,Tom Hardy,,tom@example,2022-13-01,59000,Sales,,9876123000
+113,Olivia Martin,38,olivia@example.com,2021-12-25,88000,Finance,Delhi,
+114,Liam Wilson,41,liam@example.com,2022-02-30,92000,IT,Bangalore,9988770000
+115,Emma Watson,26,emma@example.com,2022-03-17,61000,Marketing,Mumbai,9876549999
+115,Emma Watson,26,emma@example.com,2022-03-17,61000,Marketing,Mumbai,9876549999
