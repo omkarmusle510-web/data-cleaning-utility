@@ -8,7 +8,7 @@ This tool helps clean messy CSV datasets by handling missing values, removing du
 
 # Live Demo
 
-https://YOUR-STREAMLIT-APP-LINK.streamlit.app
+https://data-cleaning-utility-lwcxab6gbwakwarofpvtri.streamlit.app/
 
 ---
 
